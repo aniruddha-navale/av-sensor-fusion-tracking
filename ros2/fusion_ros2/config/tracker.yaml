@@ -1,0 +1,10 @@
+sensor_fusion_tracker:
+  ros__parameters:
+    frame_id: base_link
+    accel_noise_std: 2.0
+    confirm_hits: 3
+    confirm_window: 5
+    max_misses_confirmed: 6
+    camera:
+      fx: 1266.4
+      cx: 816.3
